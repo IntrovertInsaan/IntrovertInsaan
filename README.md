@@ -15,7 +15,7 @@ I build interactive software, web applications, CLI tools, and 3D web experience
 
 **[Internals-X](https://internals-x.pages.dev/)** - Learn Git from the inside out by running real commands in a guided terminal and watching Git's object model come alive in 3D.
 
-**[OtakuSen](https://github.com/IntrovertInsaan/OtakuSen)** - Full-featured media tracker for anime, manga, manhwa, manhua, games, movies, and more, with reviews, notes, favorites, achievements, profiles, search, and a real-time community forum.
+**[OtakuSen](https://otakusen.pages.dev/)** - Full-featured media tracker for anime, manga, manhwa, manhua, games, movies, and more, with reviews, notes, favorites, achievements, profiles, search, and a real-time community forum.
 
 **[decryptors](https://github.com/IntrovertInsaan/decryptors)** - CLI puzzle game where you decrypt hidden information through unconventional thinking.
 

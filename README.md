@@ -35,7 +35,7 @@ Most of my current work is private and under active development.
 Worked remotely under the mentorship of a senior software engineer on practical web development and production application work.
 
 - Worked on assigned development issues, researching and learning the technologies and concepts needed to solve them
-- Built web features using **HTML, CSS, JavaScript, and Astro**, while learning **Three.js through Three.js Journey** and applying it to interactive 3D web experiences
+- Built web features using **HTML, CSS, JavaScript, and Astro**, while learning **Threejs through Threejs Journey** and applying it to interactive 3D web experiences
 - Worked with **Ruby on Rails**, contributing to application development, testing, and production code
 - Worked across **frontend, backend, databases, testing, and developer tooling** throughout the internship
 
@@ -44,13 +44,13 @@ Worked remotely under the mentorship of a senior software engineer on practical 
 
 | Layer | Technologies |
 |:---|:---|
-| **Languages** | Ruby, Rust, Python, TypeScript |
+| **Languages** | Ruby, TypeScript, Python, Rust |
 | **Frontend** | Astro, React, Svelte, TailwindCSS |
-| **Backend** | Ruby on Rails, Node.js, Hono |
-| **3D & Graphics** | Three.js, React Three Fiber, Blender |
-| **Database** | PostgreSQL, SQLite, Turso |
+| **Backend** | Ruby on Rails, Nodejs, Hono |
+| **3D & Graphics** | Threejs, React Three Fiber, Blender |
+| **Database** | PostgreSQL, SQL(various) |
 | **DevOps** | Linux, Docker, Nginx, Bash scripting, GitHub Actions |
-| **Tooling** | Kitty, Neovim, Zsh, Git |
+| **Tooling and Configuration** | Kitty, Neovim, Zsh, Git, Lua |
 
 
 ## Memory Athlete (6+ years)

@@ -5,9 +5,10 @@ I build interactive software, web applications, CLI tools, and 3D web experience
 
 ## Projects
 
-**[Krubiks](https://krubiks.pages.dev/)** - Interactive 3D training environment for blindfolded Rubik's Cube solving, combining method lessons, guided memo visualization, Speffz tracing, flashcards, and step-by-step execution.
 
-**[MEMOORIZE](https://memoorize.pages.dev/)** - Competitive mind games to test your memory, attention, spatial reasoning, reaction speed, and more.
+**[Memoorize](https://memoorize.pages.dev/)** - Competitive mind games to test your memory, attention, spatial reasoning, reaction speed, and more.
+
+**[Krubiks](https://krubiks.pages.dev/)** - Interactive 3D training environment for blindfolded Rubik's Cube solving, combining method lessons, guided memo visualization, Speffz tracing, flashcards, and step-by-step execution.
 
 **[Low-poly Farm](https://low-poly-farm.pages.dev/)** - Interactive 3D portfolio world with portals, day/night cycles, weather, a 3D library, and WASD exploration.
 
